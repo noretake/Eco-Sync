@@ -1,5 +1,5 @@
 # Eco Sync
-Day 1 0f 10 contributing.
+Day 1.5 and more 0f 10 contributing.
 
 Eco Sync is a hackathon chatbot that turns WhatsApp exports, email, and Microsoft Teams conversations into a searchable group memory. It answers in a web dashboard and has webhook/poller hooks for each channel. It runs fully with zero keys in lexical mode, or adds grounded OpenAI-compatible answers and embeddings when configured.
 
